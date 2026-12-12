@@ -147,3 +147,7 @@ Crafted by **[Tanish Vijay](https://tanish.digital)**
 ## 📄 License
 
 This project is open-source and licensed under the [MIT License](LICENSE).
+
+## Usage guide
+
+[Navigate notes with a heading rail](https://tools.tanish.digital/blog/obsidian/obsidian-notion-toc/navigate-notes-with-a-heading-rail/). Shows how to use the heading rail in a long note.
