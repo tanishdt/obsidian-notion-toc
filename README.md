@@ -12,6 +12,8 @@ A slim rail of ticks sits quietly on the right edge of your note. Tick length re
 
 ---
 
+This version is for headings in Markdown notes. To navigate groups, cards, and headings on a Canvas, use [Notion TOC for Canvas](https://github.com/tanishdt/obsidian-canvas-toc#readme).
+
 ## 📸 Visual Overview
 
 ### 1. Minimal Tick Rail (Reading Mode)
