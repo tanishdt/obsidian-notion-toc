@@ -151,3 +151,7 @@ This project is open-source and licensed under the [MIT License](LICENSE).
 ## Usage guide
 
 [Navigate notes with a heading rail](https://tools.tanish.digital/blog/obsidian/obsidian-notion-toc/navigate-notes-with-a-heading-rail/). Shows how to use the heading rail in a long note.
+
+## Reuse and attribution
+
+This plugin was created by [Tanish Vijay](https://tanish.digital/). Under the [MIT License](LICENSE), retain the original copyright and license notices in copies and substantial portions of the software.
